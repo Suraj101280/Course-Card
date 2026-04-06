@@ -17,7 +17,7 @@ function Course() {
                     <button>Enroll Now</button>
                 </div>
 
-                {/*First Box*/ }
+                {/*Second Box*/ }
                 <div className="card">
                     <div className="card-img">
                     <img src="/web.jpg"/>
@@ -29,7 +29,7 @@ function Course() {
                     <button>Enroll Now</button>
                 </div>
 
-                {/*First Box*/ }
+                {/*Third Box*/ }
                 <div className="card">
                     <div className="card-img">
                     <img src="/web.jpg"/>
@@ -41,7 +41,7 @@ function Course() {
                     <button>Enroll Now</button>
                 </div>
 
-                {/*First Box*/ }
+                {/*Fourth Box*/ }
                 <div className="card">
                     <div className="card-img">
                     <img src="/web.jpg"/>
